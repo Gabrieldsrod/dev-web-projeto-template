@@ -1,8 +1,8 @@
 import React from "react";
 import { Card, CardContent } from "@/components/ui/card";
-import Chef1 from "../assets/images/chef-1.webp";
-import Chef2 from "../assets/images/chef-2.webp";
-import Chef3 from "../assets/images/chef-3.webp";
+const Chef1 = "https://loremflickr.com/600/600/japanese,chef,man?lock=1";
+const Chef2 = "https://loremflickr.com/600/600/japanese,chef,woman?lock=2";
+const Chef3 = "https://loremflickr.com/600/600/sushi,chef,man?lock=3";
 
 // Centralized configuration for chef data
 const CHEF_PROFILES = [

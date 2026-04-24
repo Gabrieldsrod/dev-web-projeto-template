@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
-import HeroBG from "./../assets/images/hero-bg.webp";
+// Remove local hero image
+const HeroBG = "https://loremflickr.com/1920/1080/sushi,dark";
 
 // Configurable constants for background image and section targets
 const MENU_SECTION_ID = "#menu";

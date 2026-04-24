@@ -1,5 +1,5 @@
 import React from "react";
-import OurStoryImg from "../assets/images/our-story.webp";
+const OurStoryImg = "https://loremflickr.com/800/800/sushi,restaurant";
 
 // Constants for easy future customization
 const SECTION_ID = "about";

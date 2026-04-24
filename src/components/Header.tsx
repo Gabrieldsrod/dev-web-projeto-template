@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
-import Logo from "../assets/images/logo.png";
+const Logo = "https://loremflickr.com/400/200/sushi,logo";
 
 // Navigation link configuration for easier future updates
 const NAV_ITEMS = [

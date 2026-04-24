@@ -1,5 +1,5 @@
 import React from 'react';
-import Logo from "../assets/images/logo.png";
+const Logo = "https://loremflickr.com/400/200/sushi,logo";
 import { Facebook, Instagram, Youtube } from 'lucide-react';
 
 // Configuration constants for easier future edits
