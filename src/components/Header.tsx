@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
-const Logo = "https://loremflickr.com/400/200/sushi,logo";
+const Logo = "/src/assets/images/image.png";
 
 // Navigation link configuration for easier future updates
 const NAV_ITEMS = [
@@ -46,7 +46,7 @@ const Header = () => {
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Brand Logo */}
           <div className="flex-shrink-0">
-            <img src={Logo} width={200} height={200} className="p-2"/>
+            <img src={Logo} width={70} height={150} className="p-1"/>
           </div>
 
           {/* Desktop Navigation */}

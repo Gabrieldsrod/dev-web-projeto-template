@@ -27,7 +27,7 @@ const About = () => {
             {/* Story Paragraphs */}
             <div className="space-y-4 text-muted-foreground text-lg leading-relaxed">
               <p data-aos="fade-up" data-aos-delay="200">
-                Fundado em 2018, o RestoOne tem sido um farol de excelência culinária japonesa,
+                Fundado em 2018, o Yukihira tem sido um farol de excelência culinária japonesa,
                 combinando técnicas tradicionais com inovação moderna. Nossa jornada
                 começou com uma missão simples: criar experiências gastronômicas memoráveis
                 que celebram a arte do verdadeiro sushi.
@@ -35,7 +35,7 @@ const About = () => {
               <p data-aos="fade-up" data-aos-delay="400">
                 Acreditamos que uma boa comida conta uma história — do mar de onde vem,
                 das mãos que a preparam, e dos momentos que cria. Cada prato no
-                RestoOne é elaborado com ingredientes sazonais e peixes frescos,
+                Yukihira é elaborado com ingredientes sazonais e peixes frescos,
                 garantindo que cada mordida ofereça tanto sabor quanto tradição.
               </p>
               <p data-aos="fade-up" data-aos-delay="600">
@@ -68,7 +68,7 @@ const About = () => {
             <div className="relative overflow-hidden rounded-lg shadow-2xl">
               <img
                 src={OurStoryImg}
-                alt="RestoOne Restaurant Interior"
+                alt="Yukihira Restaurant Interior"
                 className="w-full h-[500px] object-cover transition-transform duration-500 hover:scale-105"
               />
               {/* Overlay for visual depth */}

@@ -33,7 +33,7 @@ const Hero = () => {
           data-aos-delay="100"
           className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-playfair font-bold text-white mb-6 leading-tight"
         >
-          Bem-vindo ao <span className="text-primary">RestoOne</span>
+          Bem-vindo ao <span className="text-primary">Yukihira</span>
         </h1>
 
         <p

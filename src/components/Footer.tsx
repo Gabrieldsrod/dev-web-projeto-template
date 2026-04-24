@@ -1,5 +1,5 @@
 import React from 'react';
-const Logo = "https://loremflickr.com/400/200/sushi,logo";
+import Logo from "/src/assets/images/logo.png";
 import { Facebook, Instagram, Youtube } from 'lucide-react';
 
 // Configuration constants for easier future edits
@@ -19,7 +19,7 @@ const QUICK_LINKS = [
 const CONTACT_INFO = {
   address: ['Rua da Tradição, 123', 'São Paulo, SP 01000-000'],
   phone: '(11) 91234-5678',
-  email: 'reservas@restoone.com.br',
+  email: 'reservas@yukihira.com.br',
 };
 
 const HOURS = [
@@ -111,7 +111,7 @@ const Footer = () => {
         {/* Copyright */}
         <div className="border-t border-border mt-8 pt-8 text-center">
           <p className="text-muted-foreground">
-            © {currentYear} RestoOne Restaurant. Todos os direitos reservados. | Feito com paixão pela culinária japonesa.
+            © {currentYear} Restaurante Yukihira. Todos os direitos reservados. | Feito com paixão pela culinária japonesa.
           </p>
         </div>
       </div>

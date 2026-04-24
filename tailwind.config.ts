@@ -63,7 +63,7 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-				// RestoOne restaurant theme colors
+				// Yukihira restaurant theme colors
 				resto_one : {
 					50: '#f7f6f3',
 					100: '#edeae3',
