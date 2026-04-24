@@ -1,5 +1,5 @@
 import React from 'react';
-import Logo from "/src/assets/images/logo.png";
+import Logo from "/src/assets/images/image.png";
 import { Facebook, Instagram, Youtube } from 'lucide-react';
 
 // Configuration constants for easier future edits
@@ -46,7 +46,7 @@ const Footer = () => {
           {/* Brand Description */}
           <div className="space-y-4">
           <div className="flex-shrink-0">
-            <img src={Logo} width={200} height={200} className="p-2"/>
+            <img src={Logo} width={100} height={100} className="p-2"/>
           </div>
             <p className="text-muted-foreground leading-relaxed">
               Experimente a excelência culinária onde cada prato conta uma história de paixão, criatividade e tradição japonesa.
