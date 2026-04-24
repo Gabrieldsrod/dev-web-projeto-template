@@ -5,10 +5,10 @@ import Logo from "../assets/images/logo.png";
 // Navigation link configuration for easier future updates
 const NAV_ITEMS = [
   { name: "Início", href: "#home" },
-  { name: "Sobre Nós", href: "#" },
-  { name: "Cardápio", href: "#" },
-  { name: "Sushimen", href: "#" },
-  { name: "Contato", href: "#" },
+  { name: "Sobre Nós", href: "#about" },
+  { name: "Cardápio", href: "#menu" },
+  { name: "Sushimen", href: "#chefs" },
+  { name: "Contato", href: "#contact" },
 ];
 
 const Header = () => {

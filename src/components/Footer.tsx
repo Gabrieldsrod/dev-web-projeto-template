@@ -11,9 +11,9 @@ const SOCIAL_LINKS = [
 
 const QUICK_LINKS = [
   { name: 'Início', href: '#home' },
-  { name: 'Sobre Nós', href: '#' },
-  { name: 'Cardápio', href: '#' },
-  { name: 'Sushimen', href: '#' },
+  { name: 'Sobre Nós', href: '#about' },
+  { name: 'Cardápio', href: '#menu' },
+  { name: 'Sushimen', href: '#chefs' },
 ];
 
 const CONTACT_INFO = {

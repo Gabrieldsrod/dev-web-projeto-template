@@ -2,8 +2,8 @@ import { Button } from "@/components/ui/button";
 import HeroBG from "./../assets/images/hero-bg.webp";
 
 // Configurable constants for background image and section targets
-const MENU_SECTION_ID = "#";
-const CONTACT_SECTION_ID = "#";
+const MENU_SECTION_ID = "#menu";
+const CONTACT_SECTION_ID = "#contact";
 
 const Hero = () => {
   // Smooth scroll to a target section

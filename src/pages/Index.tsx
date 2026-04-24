@@ -7,12 +7,14 @@ import Footer from "@/components/Footer";
 // Section components
 import Hero from "@/components/Hero";
 import About from "@/components/About";
+import Menu from "@/components/Menu";
 import Chefs from "@/components/Chefs";
 
 // Define the main sections of the homepage for easy customization and reordering
 const SECTIONS = [
   { id: "hero", Component: Hero },
   { id: "about", Component: About },
+  { id: "menu", Component: Menu },
   { id: "chefs", Component: Chefs },
 ];
 
